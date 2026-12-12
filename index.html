@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sahoby | Étudiante en Génie Logiciel</title>
+  <meta name="description" content="Portfolio de Sahoby, étudiante en Informatique spécialisée en Génie Logiciel : compétences, projets et contact.">
+  <meta name="author" content="Sahoby">
+
+  <!-- Polices : Poppins (titres) et Inter (texte) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+
+  <!-- Lien d'accessibilité : permet de sauter la navigation au clavier -->
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <!-- ========== EN-TÊTE / NAVIGATION ========== -->
+  <header class="site-header">
+    <nav class="nav container" aria-label="Navigation principale">
+      <a href="#accueil" class="nav__logo">Sahoby</a>
+
+      <button class="nav__toggle" id="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav-menu">
+        <span class="nav__toggle-bar"></span>
+        <span class="nav__toggle-bar"></span>
+        <span class="nav__toggle-bar"></span>
+      </button>
+
+      <ul class="nav__list" id="nav-menu">
+        <li><a href="#a-propos" class="nav__link">À propos</a></li>
+        <li><a href="#competences" class="nav__link">Compétences</a></li>
+        <li><a href="#projets" class="nav__link">Projets</a></li>
+        <li><a href="#formation" class="nav__link">Formation</a></li>
+        <li><a href="#contact" class="nav__link">Contact</a></li>
+      </ul>
+
+      <button class="theme-toggle" id="theme-toggle" aria-label="Changer de thème (clair/sombre)">
+        <span aria-hidden="true">◐</span>
+      </button>
+    </nav>
+  </header>
+
+  <main id="contenu">
+
+    <!-- ========== ACCUEIL (HERO) ========== -->
+    <section class="hero container" id="accueil">
+      <div class="hero__text">
+        <p class="hero__eyebrow">Bonjour, je suis</p>
+        <h1 class="hero__title">Sahoby</h1>
+        <p class="hero__role">Étudiante en Informatique · Génie Logiciel</p>
+        <p class="hero__tagline">[À compléter : ta phrase d'accroche]</p>
+        <div class="hero__actions">
+          <a href="#projets" class="btn btn--primary">Voir mes projets</a>
+          <a href="#contact" class="btn btn--secondary">Me contacter</a>
+        </div>
+      </div>
+      <div class="hero__image">
+        <img src="assets/images/sahoby.jpg" alt="Portrait de Sahoby" width="360" height="360">
+      </div>
+    </section>
+
+    <!-- ========== À PROPOS ========== -->
+    <section class="section container reveal" id="a-propos">
+      <h2 class="section__title">À propos</h2>
+      <div class="about">
+        <p>[À compléter : présentation personnelle et académique]</p>
+        <p>[À compléter : ton parcours en informatique]</p>
+        <p>[À compléter : tes objectifs professionnels]</p>
+        <h3>Centres d'intérêt</h3>
+        <ul class="tags">
+          <li>[Intérêt 1]</li>
+          <li>[Intérêt 2]</li>
+          <li>[Intérêt 3]</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ========== COMPÉTENCES ========== -->
+    <section class="section container reveal" id="competences">
+      <h2 class="section__title">Compétences</h2>
+      <div class="skills">
+        <article class="card">
+          <h3 class="card__title">Frontend</h3>
+          <ul class="tags">
+            <li>[Techno]</li>
+            <li>[Techno]</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3 class="card__title">Backend</h3>
+          <ul class="tags">
+            <li>[Techno]</li>
+            <li>[Techno]</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3 class="card__title">Bases de données</h3>
+          <ul class="tags">
+            <li>[Techno]</li>
+            <li>[Techno]</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3 class="card__title">Outils</h3>
+          <ul class="tags">
+            <li>Git</li>
+            <li>GitHub</li>
+            <li>VS Code</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- ========== PROJETS ========== -->
+    <section class="section container reveal" id="projets">
+      <h2 class="section__title">Projets</h2>
+      <div class="projects">
+
+        <article class="card project">
+          <h3 class="card__title">[Nom du projet 1]</h3>
+          <p class="project__desc">[À compléter : description]</p>
+          <ul class="project__features">
+            <li>[Fonctionnalité 1]</li>
+            <li>[Fonctionnalité 2]</li>
+          </ul>
+          <ul class="tags">
+            <li>[Techno]</li>
+            <li>[Techno]</li>
+          </ul>
+          <a href="#" class="project__link" target="_blank" rel="noopener noreferrer">Voir sur GitHub</a>
+        </article>
+
+        <article class="card project">
+          <h3 class="card__title">[Nom du projet 2]</h3>
+          <p class="project__desc">[À compléter : description]</p>
+          <ul class="project__features">
+            <li>[Fonctionnalité 1]</li>
+            <li>[Fonctionnalité 2]</li>
+          </ul>
+          <ul class="tags">
+            <li>[Techno]</li>
+            <li>[Techno]</li>
+          </ul>
+          <a href="#" class="project__link" target="_blank" rel="noopener noreferrer">Voir sur GitHub</a>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ========== FORMATION ========== -->
+    <section class="section container reveal" id="formation">
+      <h2 class="section__title">Formation</h2>
+      <ol class="timeline">
+        <li class="timeline__item">
+          <p class="timeline__date">[Années]</p>
+          <h3 class="timeline__title">[Diplôme / Niveau]</h3>
+          <p class="timeline__place">[Établissement]</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ========== CONTACT ========== -->
+    <section class="section container reveal" id="contact">
+      <h2 class="section__title">Contact</h2>
+      <p class="contact__intro">Un projet, une opportunité ou une simple question ? N'hésitez pas à m'écrire.</p>
+      <a href="mailto:ton.email@exemple.com" class="btn btn--primary">ton.email@exemple.com</a>
+      <ul class="socials">
+        <li><a href="#" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        <li><a href="#" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        <li><a href="#" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+      </ul>
+    </section>
+
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>&copy; <span id="year"></span> Sahoby. Tous droits réservés.</p>
+      <ul class="socials">
+        <li><a href="#" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        <li><a href="#" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        <li><a href="#" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <!-- Bouton retour en haut -->
+  <button class="back-to-top" id="back-to-top" aria-label="Remonter en haut de la page">↑</button>
+
+</body>
+</html>
