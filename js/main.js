@@ -35,9 +35,15 @@ document.addEventListener("keydown", (event) => {
 const themeToggle = document.querySelector("#theme-toggle");
 const root = document.documentElement;
 
-function applyTheme(theme) {
-  root.setAttribute("data-theme", theme);
-}
+themeToggle.addEventListener("click", () => {
+  const newTheme = root.getAttribute("data-theme") === "light" ? "dark" : "light";
+  root.setAttribute("data-theme", newTheme);
+  try {
+    localStorage.setItem("theme", newTheme);
+  } catch (error) {
+    // Stockage indisponible : le thème change quand même pour cette visite
+  }
+});
 
 // Thème enregistré, sinon préférence du système, sinon sombre
 const savedTheme = localStorage.getItem("theme");
