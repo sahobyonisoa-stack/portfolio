@@ -1,6 +1,22 @@
 // Ajoute la classe "js" sur <html> : le CSS sait que JavaScript est actif
 document.documentElement.classList.add("js");
 
+// ===== 0. Toujours démarrer en haut de la page au chargement =====
+if ("scrollRestoration" in history) {
+  history.scrollRestoration = "manual"; // le navigateur ne rejoue plus l'ancienne position
+}
+
+function resetToTop() {
+  if (window.location.hash) {
+    // Retire le #section de l'adresse sans recharger la page
+    history.replaceState(null, "", window.location.pathname + window.location.search);
+  }
+  window.scrollTo({ top: 0, left: 0, behavior: "instant" });
+}
+
+resetToTop();
+window.addEventListener("load", resetToTop);
+
 // ===== 1. Année dynamique dans le footer =====
 const yearElement = document.querySelector("#year");
 yearElement.textContent = new Date().getFullYear();
@@ -45,16 +61,6 @@ themeToggle.addEventListener("click", () => {
   }
 });
 
-// Thème enregistré, sinon préférence du système, sinon sombre
-const savedTheme = localStorage.getItem("theme");
-const systemPrefersLight = window.matchMedia("(prefers-color-scheme: light)").matches;
-applyTheme(savedTheme || (systemPrefersLight ? "light" : "dark"));
-
-themeToggle.addEventListener("click", () => {
-  const newTheme = root.getAttribute("data-theme") === "light" ? "dark" : "light";
-  applyTheme(newTheme);
-  localStorage.setItem("theme", newTheme);
-});
 
 // ===== 4. Apparition progressive au scroll =====
 const revealElements = document.querySelectorAll(".reveal");
